@@ -1,2 +1,2 @@
-Please see docs/Blotch3dManual.pdf
+Please see doc/Blotch3dManual.pdf
 ============================
